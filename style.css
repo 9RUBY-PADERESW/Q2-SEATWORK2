@@ -1,0 +1,114 @@
+
+/* general style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    color: #202a35;
+}
+
+/* navbar */
+.navbar {
+    background-color: #20262d !important;
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+}
+
+.navbar-brand img {
+    background-color: white;
+    border-radius: 50%;
+}
+
+.navbar .nav-link {
+    color: white !important;
+    margin: 0 8px;
+}
+
+.navbar .nav-link:hover {
+    color: #8bbcff !important;
+}
+
+.navbar .nav-link.active {
+    color: #8bbcff !important;
+}
+
+/* header */
+.contact-header {
+    background: linear-gradient(rgba(15, 45, 80, 0.6), rgba(15, 45, 80, 0.6)),
+                url("https://cdn.phototourl.com/anon/2026-11-26-334da449-8361-46e7-a946-4e62fea32558.webp");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 75px 20px;
+}
+
+/* contact form */
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form h2 {
+    color: #1268e8;
+    margin-bottom: 20px;
+}
+
+/* buttons */
+.btn-primary {
+    background-color: #1268e8;
+    border-color: #1268e8;
+}
+
+.btn-primary:hover {
+    background-color: #0c50b5;
+    border-color: #0c50b5;
+}
+
+/* contact information */
+.contact-info {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info h2 {
+    background-color: #1268e8;
+    color: white;
+    padding: 25px 30px;
+    margin: 0;
+}
+
+.contact-info p {
+    padding: 0 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.campus-photo {
+    display: block;
+    width: calc(100% - 60px);
+    height: 200px;
+    object-fit: contain;
+    margin: 25px 30px;
+    border-radius: 8px;
+}
+
+/* footer */
+footer {
+    background-color: #20262d;
+    color: white;
+    padding: 20px;
+}
+
+/* mobile screen */
+@media (max-width: 768px) {
+    .contact-header {
+        padding: 50px 15px;
+    }
+}
